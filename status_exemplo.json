@@ -1,0 +1,17 @@
+{
+  "projeto": "Implantação de IA no backoffice",
+  "cliente": "Cliente Exemplo (fictício)",
+  "semana": "01/12 a 05/12/2026",
+  "empresa": "Sua Empresa",
+  "cor_destaque": "1F9D55",
+  "frentes": [
+    {"nome": "RH / DP", "status": "amarelo",
+     "realizado": ["Skill de conferência da folha rodando com 2 competências", "Matriz de achados validada com o time de DP"],
+     "previsto": ["Rodar a competência de novembro", "Treinar 2 analistas no uso da skill"],
+     "bloqueios": ["Aguardando a convenção coletiva vigente para atualizar os pisos"]},
+    {"nome": "Operações", "status": "verde",
+     "realizado": ["Checklist mensal de medição automatizado"],
+     "previsto": ["Piloto do relatório automático para a diretoria"],
+     "bloqueios": []}
+  ]
+}
